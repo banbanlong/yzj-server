@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/LoadBanceSvr.dir/LoadBanceConnection.cpp.o CMakeFiles/LoadBanceSvr.dir/LoadBanceServer.cpp.o CMakeFiles/LoadBanceSvr.dir/main.cpp.o -o ../bin/LoadBanceSvr  ../lib/libEdoyunNet.a ../lib/libLoginSvr.a ../lib/libEdoyunNet.a -lmysqlclient 

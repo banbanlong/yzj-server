@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/SigSvr.dir/ConnrectionManager.cpp.o CMakeFiles/SigSvr.dir/SigConnection.cpp.o CMakeFiles/SigSvr.dir/SigServer.cpp.o CMakeFiles/SigSvr.dir/main.cpp.o -o ../bin/SigSvr  ../lib/libEdoyunNet.a 

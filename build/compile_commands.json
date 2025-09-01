@@ -1,0 +1,152 @@
+[
+{
+  "directory": "/home/banchenglong/projects/ENET/build/EdoyunNet",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/EdoyunNet -g -std=gnu++11 -o CMakeFiles/EdoyunNet.dir/Acceptor.cpp.o -c /home/banchenglong/projects/ENET/EdoyunNet/Acceptor.cpp",
+  "file": "/home/banchenglong/projects/ENET/EdoyunNet/Acceptor.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/EdoyunNet",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/EdoyunNet -g -std=gnu++11 -o CMakeFiles/EdoyunNet.dir/BufferReader.cpp.o -c /home/banchenglong/projects/ENET/EdoyunNet/BufferReader.cpp",
+  "file": "/home/banchenglong/projects/ENET/EdoyunNet/BufferReader.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/EdoyunNet",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/EdoyunNet -g -std=gnu++11 -o CMakeFiles/EdoyunNet.dir/BufferWriter.cpp.o -c /home/banchenglong/projects/ENET/EdoyunNet/BufferWriter.cpp",
+  "file": "/home/banchenglong/projects/ENET/EdoyunNet/BufferWriter.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/EdoyunNet",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/EdoyunNet -g -std=gnu++11 -o CMakeFiles/EdoyunNet.dir/EpollTaskScheduler.cpp.o -c /home/banchenglong/projects/ENET/EdoyunNet/EpollTaskScheduler.cpp",
+  "file": "/home/banchenglong/projects/ENET/EdoyunNet/EpollTaskScheduler.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/EdoyunNet",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/EdoyunNet -g -std=gnu++11 -o CMakeFiles/EdoyunNet.dir/EventLoop.cpp.o -c /home/banchenglong/projects/ENET/EdoyunNet/EventLoop.cpp",
+  "file": "/home/banchenglong/projects/ENET/EdoyunNet/EventLoop.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/EdoyunNet",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/EdoyunNet -g -std=gnu++11 -o CMakeFiles/EdoyunNet.dir/TaskScheduler.cpp.o -c /home/banchenglong/projects/ENET/EdoyunNet/TaskScheduler.cpp",
+  "file": "/home/banchenglong/projects/ENET/EdoyunNet/TaskScheduler.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/EdoyunNet",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/EdoyunNet -g -std=gnu++11 -o CMakeFiles/EdoyunNet.dir/TcpConnection.cpp.o -c /home/banchenglong/projects/ENET/EdoyunNet/TcpConnection.cpp",
+  "file": "/home/banchenglong/projects/ENET/EdoyunNet/TcpConnection.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/EdoyunNet",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/EdoyunNet -g -std=gnu++11 -o CMakeFiles/EdoyunNet.dir/TcpServer.cpp.o -c /home/banchenglong/projects/ENET/EdoyunNet/TcpServer.cpp",
+  "file": "/home/banchenglong/projects/ENET/EdoyunNet/TcpServer.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/EdoyunNet",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/EdoyunNet -g -std=gnu++11 -o CMakeFiles/EdoyunNet.dir/TcpSocket.cpp.o -c /home/banchenglong/projects/ENET/EdoyunNet/TcpSocket.cpp",
+  "file": "/home/banchenglong/projects/ENET/EdoyunNet/TcpSocket.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/EdoyunNet",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/EdoyunNet -g -std=gnu++11 -o CMakeFiles/EdoyunNet.dir/Timer.cpp.o -c /home/banchenglong/projects/ENET/EdoyunNet/Timer.cpp",
+  "file": "/home/banchenglong/projects/ENET/EdoyunNet/Timer.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/EdoyunNet",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/EdoyunNet -g -std=gnu++11 -o CMakeFiles/EdoyunNet.dir/main.cpp.o -c /home/banchenglong/projects/ENET/EdoyunNet/main.cpp",
+  "file": "/home/banchenglong/projects/ENET/EdoyunNet/main.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/RtmpServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/RtmpServer -g -std=gnu++11 -o CMakeFiles/RtmpServer.dir/RtmpChunk.cpp.o -c /home/banchenglong/projects/ENET/RtmpServer/RtmpChunk.cpp",
+  "file": "/home/banchenglong/projects/ENET/RtmpServer/RtmpChunk.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/RtmpServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/RtmpServer -g -std=gnu++11 -o CMakeFiles/RtmpServer.dir/RtmpConnection.cpp.o -c /home/banchenglong/projects/ENET/RtmpServer/RtmpConnection.cpp",
+  "file": "/home/banchenglong/projects/ENET/RtmpServer/RtmpConnection.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/RtmpServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/RtmpServer -g -std=gnu++11 -o CMakeFiles/RtmpServer.dir/RtmpHandshake.cpp.o -c /home/banchenglong/projects/ENET/RtmpServer/RtmpHandshake.cpp",
+  "file": "/home/banchenglong/projects/ENET/RtmpServer/RtmpHandshake.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/RtmpServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/RtmpServer -g -std=gnu++11 -o CMakeFiles/RtmpServer.dir/RtmpServer.cpp.o -c /home/banchenglong/projects/ENET/RtmpServer/RtmpServer.cpp",
+  "file": "/home/banchenglong/projects/ENET/RtmpServer/RtmpServer.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/RtmpServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/RtmpServer -g -std=gnu++11 -o CMakeFiles/RtmpServer.dir/RtmpSession.cpp.o -c /home/banchenglong/projects/ENET/RtmpServer/RtmpSession.cpp",
+  "file": "/home/banchenglong/projects/ENET/RtmpServer/RtmpSession.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/RtmpServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/RtmpServer -g -std=gnu++11 -o CMakeFiles/RtmpServer.dir/amf.cpp.o -c /home/banchenglong/projects/ENET/RtmpServer/amf.cpp",
+  "file": "/home/banchenglong/projects/ENET/RtmpServer/amf.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/RtmpServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/RtmpServer -g -std=gnu++11 -o CMakeFiles/RtmpServer.dir/main.cpp.o -c /home/banchenglong/projects/ENET/RtmpServer/main.cpp",
+  "file": "/home/banchenglong/projects/ENET/RtmpServer/main.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/SigServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/SigServer -g -std=gnu++11 -o CMakeFiles/SigSvr.dir/ConnrectionManager.cpp.o -c /home/banchenglong/projects/ENET/SigServer/ConnrectionManager.cpp",
+  "file": "/home/banchenglong/projects/ENET/SigServer/ConnrectionManager.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/SigServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/SigServer -g -std=gnu++11 -o CMakeFiles/SigSvr.dir/SigConnection.cpp.o -c /home/banchenglong/projects/ENET/SigServer/SigConnection.cpp",
+  "file": "/home/banchenglong/projects/ENET/SigServer/SigConnection.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/SigServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/SigServer -g -std=gnu++11 -o CMakeFiles/SigSvr.dir/SigServer.cpp.o -c /home/banchenglong/projects/ENET/SigServer/SigServer.cpp",
+  "file": "/home/banchenglong/projects/ENET/SigServer/SigServer.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/SigServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/SigServer -g -std=gnu++11 -o CMakeFiles/SigSvr.dir/main.cpp.o -c /home/banchenglong/projects/ENET/SigServer/main.cpp",
+  "file": "/home/banchenglong/projects/ENET/SigServer/main.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/LoadBanceServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/LoadBanceServer -g -std=gnu++11 -o CMakeFiles/LoadBanceSvr.dir/LoadBanceConnection.cpp.o -c /home/banchenglong/projects/ENET/LoadBanceServer/LoadBanceConnection.cpp",
+  "file": "/home/banchenglong/projects/ENET/LoadBanceServer/LoadBanceConnection.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/LoadBanceServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/LoadBanceServer -g -std=gnu++11 -o CMakeFiles/LoadBanceSvr.dir/LoadBanceServer.cpp.o -c /home/banchenglong/projects/ENET/LoadBanceServer/LoadBanceServer.cpp",
+  "file": "/home/banchenglong/projects/ENET/LoadBanceServer/LoadBanceServer.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/LoadBanceServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/LoadBanceServer -g -std=gnu++11 -o CMakeFiles/LoadBanceSvr.dir/main.cpp.o -c /home/banchenglong/projects/ENET/LoadBanceServer/main.cpp",
+  "file": "/home/banchenglong/projects/ENET/LoadBanceServer/main.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/LoginServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/LoginServer -g -std=gnu++11 -o CMakeFiles/LoginSvr.dir/LoginConnection.cpp.o -c /home/banchenglong/projects/ENET/LoginServer/LoginConnection.cpp",
+  "file": "/home/banchenglong/projects/ENET/LoginServer/LoginConnection.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/LoginServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/LoginServer -g -std=gnu++11 -o CMakeFiles/LoginSvr.dir/LoginServer.cpp.o -c /home/banchenglong/projects/ENET/LoginServer/LoginServer.cpp",
+  "file": "/home/banchenglong/projects/ENET/LoginServer/LoginServer.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/LoginServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/LoginServer -g -std=gnu++11 -o CMakeFiles/LoginSvr.dir/ORMManager.cpp.o -c /home/banchenglong/projects/ENET/LoginServer/ORMManager.cpp",
+  "file": "/home/banchenglong/projects/ENET/LoginServer/ORMManager.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/LoginServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/LoginServer -g -std=gnu++11 -o CMakeFiles/LoginSvr.dir/Tcpclient.cpp.o -c /home/banchenglong/projects/ENET/LoginServer/Tcpclient.cpp",
+  "file": "/home/banchenglong/projects/ENET/LoginServer/Tcpclient.cpp"
+},
+{
+  "directory": "/home/banchenglong/projects/ENET/build/LoginServer",
+  "command": "/usr/bin/g++  -I/home/banchenglong/projects/ENET/LoginServer -g -std=gnu++11 -o CMakeFiles/LoginSvr.dir/main.cpp.o -c /home/banchenglong/projects/ENET/LoginServer/main.cpp",
+  "file": "/home/banchenglong/projects/ENET/LoginServer/main.cpp"
+}
+]

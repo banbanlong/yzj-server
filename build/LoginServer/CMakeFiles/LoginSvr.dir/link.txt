@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../lib/libLoginSvr.a CMakeFiles/LoginSvr.dir/LoginConnection.cpp.o CMakeFiles/LoginSvr.dir/LoginServer.cpp.o CMakeFiles/LoginSvr.dir/ORMManager.cpp.o CMakeFiles/LoginSvr.dir/Tcpclient.cpp.o CMakeFiles/LoginSvr.dir/main.cpp.o
+/usr/bin/ranlib ../lib/libLoginSvr.a

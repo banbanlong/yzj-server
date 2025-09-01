@@ -1,0 +1,231 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5
+					],
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20.0"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "EdoyunNet",
+					"jsonFile" : "directory-EdoyunNet-Debug-2c38d95ee915cd0e1242.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "EdoyunNet",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "RtmpServer",
+					"jsonFile" : "directory-RtmpServer-Debug-5572a84631e81bebb1a9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "RtmpServer",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "SigServer",
+					"jsonFile" : "directory-SigServer-Debug-a4c6f493c783de218b3b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 3,
+					"source" : "SigServer",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "LoadBanceServer",
+					"jsonFile" : "directory-LoadBanceServer-Debug-0a68b628becb49bfd7f8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 4,
+					"source" : "LoadBanceServer",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "LoginServer",
+					"jsonFile" : "directory-LoginServer-Debug-be9cf9209459e2ccf51a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 5,
+					"source" : "LoginServer",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "MyProject"
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "EdoyunNet",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "RtmpServer",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "SigServer",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						4
+					],
+					"name" : "LoadBanceSvr",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						5
+					],
+					"name" : "LoginSvr",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "EdoyunNet::@2dfa79936eb8dced2b5f",
+					"jsonFile" : "target-EdoyunNet-Debug-14a1f9e8aedd908ac856.json",
+					"name" : "EdoyunNet",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "LoadBanceSvr::@ba168d4c0e7eabf9c510",
+					"jsonFile" : "target-LoadBanceSvr-Debug-2d1aba7678cbe84fb99f.json",
+					"name" : "LoadBanceSvr",
+					"projectIndex" : 4
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "LoginSvr::@e567f6423189d2180152",
+					"jsonFile" : "target-LoginSvr-Debug-179679f8f1d916bced42.json",
+					"name" : "LoginSvr",
+					"projectIndex" : 5
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "RtmpServer::@a9f1299f0dc5439d1237",
+					"jsonFile" : "target-RtmpServer-Debug-5ac99777d9c2e85f438c.json",
+					"name" : "RtmpServer",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "SigSvr::@f826f6ff708707e74946",
+					"jsonFile" : "target-SigSvr-Debug-70c292c0f8ae7a981fa6.json",
+					"name" : "SigSvr",
+					"projectIndex" : 3
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/banchenglong/projects/ENET/build",
+		"source" : "/home/banchenglong/projects/ENET"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
